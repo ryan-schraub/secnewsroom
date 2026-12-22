@@ -89,7 +89,7 @@ CHKIF,CHINA SOUTHERN AIRLINES CO LTD,PEOPLES REPUBLIC OF CHINA,"Air Transportati
 LOW,LOWES COMPANIES INC,MOORESVILLE,Retail-Lumber & Other Building Materials Dealers,86286000000.0,2026-01-30,https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm
 ET-PI,Energy Transfer LP,DALLAS,Natural Gas Transmission,85536000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm
 UWTU,CITIGROUP INC,NEW YORK,National Commercial Banks,85225000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm
-WFC-PZ,WELLS FARGO & COMPANY/MN,SAN FRANCISCO,National Commercial Banks,85063000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm
+WFC-PA,WELLS FARGO & COMPANY/MN,SAN FRANCISCO,National Commercial Banks,85063000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm
 SYY,SYSCO CORP,HOUSTON,Wholesale-Groceries & Related Products,84553000000.0,2026-06-27,https://www.sec.gov/Archives/edgar/data/96021/000009602126000033/syy-20260627.htm
 ACI,"Albertsons Companies, Inc.",BOISE,Retail-Grocery Stores,83172500000.0,2026-02-28,https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm
 EIPAF,ENI SPA,ROME ITALY,Crude Petroleum & Natural Gas,82151000000.0,N/A,
@@ -184,7 +184,7 @@ MA,Mastercard Inc,PURCHASE,"Services-Business Services, NEC",29845000000.0,2025-
 SOJE,SOUTHERN CO,ATLANTA,Electric Services,29553000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm
 GILD,"GILEAD SCIENCES, INC.",FOSTER CITY,"Biological Products, (No Diagnostic Substances)",29443000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm
 PBF,PBF Energy Inc.,PARSIPPANY,Petroleum Refining,29332300000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1534504/000153450426000010/pbf-20251231.htm
-ENBNF,ENBRIDGE INC,CALGARY,Pipe Lines (No Natural Gas),29329000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm
+EBBGF,ENBRIDGE INC,CALGARY,Pipe Lines (No Natural Gas),29329000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm
 PARA,Paramount Global,NEW YORK,Television Broadcasting Stations,29213000000.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/813828/000081382825000005/para-20241231.htm
 USB-PS,US BANCORP DE,MINNEAPOLIS,National Commercial Banks,28656000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm
 PWR,"QUANTA SERVICES, INC.",HOUSTON,Electrical Work,28479697000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm
@@ -388,7 +388,7 @@ TRPRF,TC ENERGY CORP,CALGARY ALBERTA,Natural Gas Transmission,13062000000.0,N/A,
 TAP-A,MOLSON COORS BEVERAGE CO,GOLDEN,Malt Beverages,13040300000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/24545/000002454526000006/tap-20251231.htm
 WDC,WESTERN DIGITAL CORP,SAN JOSE,Computer Storage Devices,12919000000.0,2026-07-03,https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm
 BTSGU,"BrightSpring Health Services, Inc.",LOUISVILLE,Services-Home Health Care Services,12910564000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1865782/000119312526079454/btsg-20251231.htm
-RNR-PF,RENAISSANCERE HOLDINGS LTD,PEMBROKE,"Fire, Marine & Casualty Insurance",12848074000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/913144/000091314426000012/rnr-20251231.htm
+RNR-PG,RENAISSANCERE HOLDINGS LTD,PEMBROKE,"Fire, Marine & Casualty Insurance",12848074000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/913144/000091314426000012/rnr-20251231.htm
 FERG,Ferguson Enterprises Inc. /DE/,NEWPORT NEWS,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies,12833000000.0,2025-07-31,https://www.sec.gov/Archives/edgar/data/2011641/000201164125000027/ferg-20250731.htm
 AA,Alcoa Corp,PITTSBURGH,Primary Production of  Aluminum,12831000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm
 AIZN,"ASSURANT, INC.",ATLANTA,"Insurance Carriers, NEC",12814300000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1267238/000126723826000010/aiz-20251231.htm
@@ -557,6 +557,7 @@ IR,Ingersoll Rand Inc.,DAVIDSON,General Industrial Machinery & Equipment,7650900
 CNM,"Core & Main, Inc.",ST. LOUIS,"Wholesale-Durable Goods, NEC",7647000000.0,2026-02-01,https://www.sec.gov/Archives/edgar/data/1856525/000185652526000031/cnm-20260201.htm
 ARW,"ARROW ELECTRONICS, INC.",CENTENNIAL,"Wholesale-Electronic Parts & Equipment, NEC",7633870000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/7536/000110465926012765/arw-20251231x10k.htm
 MAS,MASCO CORP /DE/,LIVONIA,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures",7562000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/62996/000006299626000005/mas-20251231.htm
+A,"AGILENT TECHNOLOGIES, INC.",SANTA CLARA,Laboratory Analytical Instruments,7551000000.0,2026-10-31,https://www.sec.gov/Archives/edgar/data/1090872/000109087226000108/a-20261031.htm
 SON,SONOCO PRODUCTS CO,HARTSVILLE,Paperboard Containers & Boxes,7518753000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/91767/000009176726000008/son-20251231.htm
 ANG-PD,American National Group Inc.,WEST DEMOINES,Life Insurance,7487000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1039828/000103982826000004/angpd-20251231.htm
 BR,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",LAKE SUCCESS,"Services-Business Services, NEC",7476800000.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1383312/000162828026052243/br-20260630.htm
@@ -590,7 +591,6 @@ KGCRF,KINROSS GOLD CORP,TORONTO,Gold and Silver Ores,7051100000.0,N/A,
 LKNCY,Luckin Coffee Inc.,"XIAMEN, FUJIAN",Retail-Eating & Drinking Places,7034825000.0,N/A,
 XRXDW,Xerox Holdings Corp,NORWALK,"Computer Peripheral Equipment, NEC",7022000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1770450/000177045026000009/xrx-20251231.htm
 COMP,"Compass, Inc.",NEW YORK,Real Estate Agents & Managers (For Others),6961600000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1563190/000156319026000057/comp-20251231.htm
-A,"AGILENT TECHNOLOGIES, INC.",SANTA CLARA,Laboratory Analytical Instruments,6948000000.0,2025-10-31,https://www.sec.gov/Archives/edgar/data/1090872/000109087225000087/a-20251031.htm
 NTAP,"NetApp, Inc.",SAN JOSE,Computer Storage Devices,6925000000.0,2026-04-24,https://www.sec.gov/Archives/edgar/data/1002047/000119312526259683/ntap-20260424.htm
 RKLIF,RENTOKIL INITIAL PLC /FI,CRAWLEY,Services-Management Services,6908000000.0,N/A,
 ZIM,ZIM Integrated Shipping Services Ltd.,HAIFA,Deep Sea Foreign Transportation of  Freight,6904200000.0,N/A,
@@ -724,7 +724,7 @@ CTA-PA,"EIDP, Inc.",INDIANAPOLIS,"Plastic Material, Synth Resin/Rubber, Cellulos
 GFIOF,GOLD FIELDS LTD,SANDTON,Gold and Silver Ores,5201600000.0,N/A,
 EMR,EMERSON ELECTRIC CO,ST LOUIS,Electronic & Other Electrical Equipment (No Computer Equip),5201000000.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm
 INCY,INCYTE CORP,WILMINGTON,Services-Commercial Physical & Biological Research,5141242000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm
-NGL-PB,NGL Energy Partners LP,TULSA,Natural Gas Transmission,5141019000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/1504461/000150446126000012/ngl-20260331.htm
+NGL-PC,NGL Energy Partners LP,TULSA,Natural Gas Transmission,5141019000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/1504461/000150446126000012/ngl-20260331.htm
 CRWV,"CoreWeave, Inc.",LIVINGSTON,Services-Prepackaged Software,5131000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm
 ADT,ADT Inc.,BOCA RATON,"Services-Detective, Guard & Armored Car Services",5128607000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1703056/000170305626000022/adt-20251231.htm
 AWK,"American Water Works Company, Inc.",CAMDEN,Water Supply,5121000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1410636/000141063626000034/awk-20251231.htm
@@ -765,7 +765,7 @@ TTC,TORO CO,BLOOMINGTON,Lawn & Garden Tractors & Home Lawn & Gardens Equip,48503
 AMC,"AMC ENTERTAINMENT HOLDINGS, INC.",LEAWOOD,Services-Motion Picture Theaters,4848900000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1411579/000141157926000016/amc-20251231x10k.htm
 LOGI,LOGITECH INTERNATIONAL S.A.,SAN JOSE,"Computer Peripheral Equipment, NEC",4840761000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/1032975/000103297526000021/logi-20260331.htm
 JHIUF,James Hardie Industries plc,DUBLIN 2,"Concrete Products, Except Block & Brick",4835800000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/1159152/000115915226000045/jhx-20260331.htm
-PSA-PF,Public Storage,GLENDALE,Real Estate Investment Trusts,4824113000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1393311/000162828026007696/psa-20251231.htm
+PSA-PS,Public Storage,GLENDALE,Real Estate Investment Trusts,4824113000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1393311/000162828026007696/psa-20251231.htm
 PTEN,PATTERSON UTI ENERGY INC,HOUSTON,Drilling Oil & Gas Wells,4793596000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/889900/000088990026000013/pten-20251231.htm
 KMPB,KEMPER Corp,CHICAGO,"Fire, Marine & Casualty Insurance",4789700000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/860748/000086074826000014/kmpr-20251231.htm
 CGABL,Carlyle Group Inc.,WASHINGTON,Investment Advice,4779800000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1527166/000152716626000009/cg-20251231.htm
@@ -1062,7 +1062,7 @@ MPWR,MONOLITHIC POWER SYSTEMS INC,WEST PALM BEACH,Semiconductors & Related Devic
 AXON,"AXON ENTERPRISE, INC.",SCOTTSDALE,"Ordnance & Accessories, (No Vehicles/Guided Missiles)",2779536000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1069183/000162828026011360/axon-20251231.htm
 SABR,Sabre Corp,SOUTHLAKE,"Services-Computer Programming, Data Processing, Etc.",2770983000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1597033/000162828026008800/sabr-20251231.htm
 NMRK,"NEWMARK GROUP, INC.",NEW YORK,Real Estate Agents & Managers (For Others),2770302000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1690680/000162828026013160/nmrk-20251231.htm
-ACCH,ACCENDRA HEALTH INC/VA/,GLEN ALLEN,"Wholesale-Medical, Dental & Hospital Equipment & Supplies",2762032000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/75252/000110465926018169/omi-20251231x10k.htm
+ACCHD,ACCENDRA HEALTH INC/VA/,GLEN ALLEN,"Wholesale-Medical, Dental & Hospital Equipment & Supplies",2762032000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/75252/000110465926018169/omi-20251231x10k.htm
 CBZ,"CBIZ, Inc.",INDEPENDENCE,"Services-Business Services, NEC",2757991000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/944148/000094414826000038/cbz-20251231.htm
 PLTK,Playtika Holding Corp.,HERZLIYA PITUARCH,Services-Computer Processing & Data Preparation,2755400000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1828016/000182801626000010/playtika-20251231.htm
 BHE,BENCHMARK ELECTRONICS INC,TEMPE,Printed Circuit Boards,2748742000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/863436/000119312526064849/bhe-20251231.htm
@@ -1142,7 +1142,7 @@ WTS,WATTS WATER TECHNOLOGIES INC,NORTH ANDOVER,Miscellaneous Fabricated Metal Pr
 BALY,Bally's Corp,PROVIDENCE,Hotels & Motels,2436189000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1747079/000174707926000019/baly-20251231.htm
 GCO,GENESCO INC,NASHVILLE,Retail-Shoe Stores,2436096000.0,2026-01-31,https://www.sec.gov/Archives/edgar/data/18498/000119312526123492/gco-20260131.htm
 MET-PF,METLIFE INC,NEW YORK,Life Insurance,2436000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1099219/000109921926000013/met-20251231.htm
-AQNB,ALGONQUIN POWER & UTILITIES CORP.,OAKVILLE,Electric Services,2433600000.0,N/A,
+AGQPF,ALGONQUIN POWER & UTILITIES CORP.,OAKVILLE,Electric Services,2433600000.0,N/A,
 AVAH,"Aveanna Healthcare Holdings, Inc.",ATLANTA,Services-Home Health Care Services,2433199000.0,2026-01-03,https://www.sec.gov/Archives/edgar/data/1832332/000119312526115851/avah-20260103.htm
 NFG,NATIONAL FUEL GAS CO,WILLIAMSVILLE,Natural Gas Distribution,2431343000.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/70145/000007014526000042/nfg-20260930.htm
 DK,"Delek US Holdings, Inc.",BRENTWOOD,Petroleum Refining,2429400000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1694426/000162828026012664/dk-20251231.htm
@@ -1150,7 +1150,7 @@ TITN,Titan Machinery Inc.,WEST FARGO,"Retail-Retail Stores, NEC",2427107000.0,20
 TPGXL,TPG Inc.,FORT WORTH,Investment Advice,2424138000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1880661/000188066126000011/tpg-20251231.htm
 QUAD,"Quad/Graphics, Inc.",SUSSEX,Commercial Printing,2419900000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1481792/000148179226000042/quad-20251231.htm
 VLGEA,VILLAGE SUPER MARKET INC,SPRINGFIELD,Retail-Grocery Stores,2405707000.0,2026-07-25,https://www.sec.gov/Archives/edgar/data/103595/000010359526000018/vlgea-20260725.htm
-TSLTF,TRANSALTA CORP,CALGARY,Electric Services,2405000000.0,N/A,
+TRNTF,TRANSALTA CORP,CALGARY,Electric Services,2405000000.0,N/A,
 BRBR,"BELLRING BRANDS, INC.",CLAYTON,Food and Kindred Products,2398400000.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/1772016/000177201626000027/brbr-20260930.htm
 PPLI,IAC Inc.,NEW YORK,"Services-Computer Programming, Data Processing, Etc.",2393189000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1800227/000162828026009997/iaci-20251231.htm
 ORI,OLD REPUBLIC INTERNATIONAL CORP,CHICAGO,Surety Insurance,2389400000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/74260/000007426026000008/ori-20251231.htm
@@ -1158,7 +1158,7 @@ RPRX,Royalty Pharma plc,NEW YORK,Pharmaceutical Preparations,2378193000.0,2025-1
 AMP,AMERIPRISE FINANCIAL INC,MINNEAPOLIS,Investment Advice,2374000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/820027/000082002726000011/amp-20251231.htm
 BZH,BEAZER HOMES USA INC,ATLANTA,Operative Builders,2371555000.0,2025-09-30,https://www.sec.gov/Archives/edgar/data/915840/000091584025000075/bzh-20250930.htm
 ITRI,"ITRON, INC.",LIBERTY LAKE,Instruments For Meas & Testing of  Electricity & Elec Signals,2367194000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/780571/000078057126000033/itri-20251231.htm
-DTG,DTE ENERGY CO,DETROIT,Electric Services,2349000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm
+DTB,DTE ENERGY CO,DETROIT,Electric Services,2349000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm
 HIMS,"Hims & Hers Health, Inc.",SAN FRANCISCO,Services-Offices & Clinics of  Doctors of  Medicine,2347637000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm
 BKKT,"Bakkt Holdings, Inc.",NEW YORK,Finance Services,2335243000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1820302/000162828026019870/bakkt-20251231.htm
 FLNC,"Fluence Energy, Inc.",ARLINGTON,"Miscellaneous Electrical Machinery, Equipment & Supplies",2334064000.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm
@@ -1376,7 +1376,7 @@ TTAM,Titan America SA,BRUSSELS,Mining & Quarrying of  Nonmetallic Minerals (No F
 TDC,TERADATA CORP /DE/,SAN DIEGO,Services-Prepackaged Software,1663000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/816761/000162828026012671/tdc-20251231.htm
 PRKS,United Parks & Resorts Inc.,ORLANDO,Services-Miscellaneous Amusement & Recreation,1662559000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1564902/000119312526088288/prks-20251231.htm
 BRC,BRADY CORP,MILWAUKEE,Miscellaneous Manufacturing Industries,1661565000.0,2026-07-31,https://www.sec.gov/Archives/edgar/data/746598/000074659826000044/brc-20260731.htm
-MTB-PL,M&T BANK CORP,BUFFALO,State Commercial Banks,1657000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/36270/000003627026000010/mtb-20251231.htm
+MTB-PH,M&T BANK CORP,BUFFALO,State Commercial Banks,1657000000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/36270/000003627026000010/mtb-20251231.htm
 CXT,"Crane NXT, Co.",WALTHAM,Miscellaneous Fabricated Metal Products,1656700000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/25445/000002544526000009/cxt-20251231.htm
 VRSN,VERISIGN INC/CA,RESTON,Services-Computer Programming Services,1656600000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1014473/000101447326000006/vrsn-20251231.htm
 BILL,"BILL Holdings, Inc.",SAN JOSE,Services-Prepackaged Software,1653160000.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1786352/000162828026058238/bill-20260630.htm
@@ -1736,7 +1736,7 @@ STRZ,STARZ ENTERTAINMENT CORP /CN/,SANTA MONICA,Services-Motion Picture & Video 
 GLBE,Global-E Online Ltd.,PETAH,Services-Prepackaged Software,962195000.0,N/A,
 OSW,ONESPAWORLD HOLDINGS Ltd,NASSAU,Services-Membership Sports & Recreation Clubs,961001000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1758488/000119312526062456/osw-20251231.htm
 TTAN,"ServiceTitan, Inc.",GLENDALE,Services-Prepackaged Software,960965000.0,2026-01-31,https://www.sec.gov/Archives/edgar/data/1638826/000163882626000028/ttan-20260131.htm
-SHO-PH,"Sunstone Hotel Investors, Inc.",ALISO VIEJO,Hotels & Motels,960126000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1295810/000110465926021440/sho-20251231x10k.htm
+SHO-PI,"Sunstone Hotel Investors, Inc.",ALISO VIEJO,Hotels & Motels,960126000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1295810/000110465926021440/sho-20251231x10k.htm
 CRVL,CORVEL CORP,IRVINE,"Insurance Agents, Brokers & Service",958527000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/874866/000119312526237024/crvl-20260331.htm
 MDGL,"MADRIGAL PHARMACEUTICALS, INC.",WEST CONSHOHOCKEN,Pharmaceutical Preparations,958403000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1157601/000162828026009514/mdgl-20251231.htm
 SUI,SUN COMMUNITIES INC,SOUTHFIELD,Real Estate Investment Trusts,957696000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/912593/000091259326000086/sui-20251231.htm
@@ -1862,7 +1862,7 @@ HTOEU,H2O AMERICA,SAN JOSE,Water Supply,805594000.0,2025-12-31,https://www.sec.g
 TLPPF,Telix Pharmaceuticals Ltd,NORTH MELBOURNE,Pharmaceutical Preparations,803794000.0,N/A,
 OSIS,OSI SYSTEMS INC,HAWTHORNE,Semiconductors & Related Devices,802047000.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1039065/000110465926099752/osis-20260630x10k.htm
 TG,TREDEGAR CORP,RICHMOND,Rolling Drawing & Extruding of  Nonferrous Metals,800821000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/850429/000162828026016665/tg-20251231.htm
-TEN-PE,TSAKOS ENERGY NAVIGATION LTD,ATHENS,Deep Sea Foreign Transportation of  Freight,798689000.0,N/A,
+TEN-PF,TSAKOS ENERGY NAVIGATION LTD,ATHENS,Deep Sea Foreign Transportation of  Freight,798689000.0,N/A,
 TPL,Texas Pacific Land Corp,DALLAS,Oil Royalty Traders,798190000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1811074/000181107426000018/tpl-20251231.htm
 SKYW,SKYWEST INC,ST GEORGE,"Air Transportation, Scheduled",797158000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/793733/000110465926016358/skyw-20251231x10k.htm
 GDRX,"GoodRx Holdings, Inc.",SANTA MONICA,Services-Computer Processing & Data Preparation,796853000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1809519/000180951926000031/gdrx-20251231.htm
@@ -2001,7 +2001,7 @@ CVGW,CALAVO GROWERS INC,SANTA PAULA,Agricultural Services,648434000.0,2025-10-31
 LCUT,"LIFETIME BRANDS, INC",GARDEN CITY,"Cutlery, Handtools & General Hardware",647933000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/874396/000087439626000008/lcut-20251231.htm
 RIOT,"Riot Platforms, Inc.",CASTLE ROCK,Finance Services,647435000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1167419/000110465926022322/riot-20251231x10k.htm
 KMT,KENNAMETAL INC,PITTSBURGH,"Machine Tools, Metal Cutting Types",646119000.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/55242/000162828026056143/kmt-20260630.htm
-HL-PB,HECLA MINING CO/DE/,COEUR D'ALENE,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),645957000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/719413/000119312526055059/hl-20251231.htm
+HL,HECLA MINING CO/DE/,COEUR D'ALENE,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),645957000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/719413/000119312526055059/hl-20251231.htm
 TRS,TRIMAS CORP,BLOOMFIELD HILLS,Metal Forgings & Stampings,645720000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/842633/000084263326000012/trs-20251231.htm
 RM,Regional Management Corp.,GREER,Personal Credit Institutions,645598000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1519401/000119312526061549/rm-20251231.htm
 DOCS,"Doximity, Inc.",SAN FRANCISCO,Services-Computer Programming Services,644863000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/1516513/000151651326000025/docs-20260331.htm
@@ -2196,7 +2196,7 @@ KRMN,Karman Holdings Inc.,HUNTINGTON BEACH,"Aircraft Parts & Auxiliary Equipment
 PRPL,"Purple Innovation, Inc.",LEHI,Household Furniture,468725000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1643953/000121390026036974/ea0274767-10k_purple.htm
 EVH,"Evolent Health, Inc.",ARLINGTON,Services-Management Services,468719000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1628908/000162890826000015/evh-20251231.htm
 HIPO,Hippo Holdings Inc.,SAN JOSE,"Fire, Marine & Casualty Insurance",468600000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000008/hippo-20251231.htm
-CODI-PC,Compass Diversified Holdings,WESTPORT,Household Furniture,468557000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm
+CODI-PA,Compass Diversified Holdings,WESTPORT,Household Furniture,468557000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1345126/000134512626000026/codi-20251231.htm
 WOLF,"WOLFSPEED, INC.",DURHAM,Semiconductors & Related Devices,468300000.0,2026-06-28,https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm
 PHR,"Phreesia, Inc.",WILMINGTON,"Services-Business Services, NEC",467819000.0,2026-01-31,https://www.sec.gov/Archives/edgar/data/1412408/000141240826000079/phr-20260131.htm
 KRT,Karat Packaging Inc.,CHINO,"Plastics Products, NEC",467743000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1758021/000175802126000010/krt-20251231.htm
@@ -2516,7 +2516,7 @@ HAFC,HANMI FINANCIAL CORP,LOS ANGELES,National Commercial Banks,270165000.0,2025
 KNOP,KNOT Offshore Partners LP,ABERDEEN,Water Transportation,269306000.0,N/A,
 VREOF,Vireo Growth Inc.,MINNEAPOLIS,Pharmaceutical Preparations,268769268.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1771706/000110465926029561/vreof-20251231x10k.htm
 JAN,"Janus Living, Inc.",DENVER,Real Estate Investment Trusts,268300000.0,N/A,
-LGNYZ,LIGAND PHARMACEUTICALS INC,SAN DIEGO,Pharmaceutical Preparations,268087000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm
+LGNZZ,LIGAND PHARMACEUTICALS INC,SAN DIEGO,Pharmaceutical Preparations,268087000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/886163/000088616326000006/lgnd-20251231.htm
 KRP,"Kimbell Royalty Partners, LP",FORT WORTH,Crude Petroleum & Natural Gas,267584785.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1657788/000110465926020477/krp-20251231x10k.htm
 MPX,MARINE PRODUCTS CORP,ATLANTA,Ship & Boat Building & Repairing,267316000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1129155/000110465926021478/mpx-20251231x10k.htm
 SALM,"SALEM MEDIA GROUP, INC. /DE/",IRVING,Radio Broadcasting Stations,266966000.0,2022-12-31,https://www.sec.gov/Archives/edgar/data/1050606/000119312523067859/d447668d10k.htm
@@ -2933,6 +2933,7 @@ GYRE,"GYRE THERAPEUTICS, INC.",SAN DIEGO,Pharmaceutical Preparations,116588000.0
 CNS,"COHEN & STEERS, INC.",NEW YORK,Investment Advice,116460000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1284812/000128481226000011/cns-20251231.htm
 SWAG,"Stran & Company, Inc.",QUINCY,Services-Advertising Agencies,116191000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1872525/000121390026034104/ea0282261-10k_stran.htm
 ALYAF,Alithya Group inc,MONTREAL,"Services-Computer Programming, Data Processing, Etc.",115818000.0,N/A,
+CNDR,"ConsumerDirect, Inc",IRVINE,Services-Computer Processing & Data Preparation,115698616.0,N/A,
 COCO,"Vita Coco Company, Inc.",NEW YORK,Beverages,115669000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1482981/000148298126000022/coco-20251231.htm
 TLLTF,TILT Holdings Inc.,VANCOUVER,Cigarettes,115614000.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1761510/000155837025004669/tilt-20241231x10k.htm
 NPK,NATIONAL PRESTO INDUSTRIES INC,EAU CLAIRE,"Ordnance & Accessories, (No Vehicles/Guided Missiles)",115604000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/80172/000143774926008214/npk20251231_10k.htm
@@ -3066,7 +3067,7 @@ STAG,"STAG Industrial, Inc.",BOSTON,Real Estate Investment Trusts,85474000.0,202
 JYD,Jayud Global Logistics Ltd,SHENZHEN,Arrangement of  Transportation of  Freight & Cargo,85473408.0,N/A,
 USIO,"Usio, Inc.",SAN ANTONIO,"Functions Related To Depository Banking, NEC",85393626.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1088034/000143774926008833/usio20251231_10k.htm
 GHI,Greystone Housing Impact Investors LP,OMAHA,Finance Services,85389766.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1059142/000119312526108471/ghi-20251231.htm
-LAB,STANDARD BIOTOOLS INC.,BOSTON,Pharmaceutical Preparations,85331000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1162194/000119312526108326/lab-20251231.htm
+TRLN,STANDARD BIOTOOLS INC.,BOSTON,Pharmaceutical Preparations,85331000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1162194/000119312526108326/lab-20251231.htm
 NIPG,NIP Group Inc.,STOCKHOLM,Services-Miscellaneous Amusement & Recreation,85318436.0,N/A,
 DCTH,"DELCATH SYSTEMS, INC.",QUEENSBURY,Surgical & Medical Instruments & Apparatus,85231000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/872912/000162828026012019/dcth-20251231.htm
 FDMT,"4D Molecular Therapeutics, Inc.",EMERYVILLE,"Biological Products, (No Diagnostic Substances)",85209000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm
@@ -3105,7 +3106,7 @@ MNYWW,MoneyHero Ltd,SINGAPORE,"Services-Business Services, NEC",79510746.0,N/A,
 FRGE,"Forge Global Holdings, Inc.",SAN FRANCISCO,"Security & Commodity Brokers, Dealers, Exchanges & Services",79329000.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1827821/000162828025010942/forge-20241231.htm
 SLP,"Simulations Plus, Inc.",RESEARCH TRIANGLE PARK,Services-Computer Integrated Systems Design,79179000.0,2025-08-31,https://www.sec.gov/Archives/edgar/data/1023459/000102345925000060/simu-20250831.htm
 WYFI,"WhiteFiber, Inc.",NEW YORK,Finance Services,79164252.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2042022/000121390026034341/ea0278305-10k_white.htm
-CSPI,CSP INC /MA/,LOWELL,Services-Computer Integrated Systems Design,79061000.0,2025-09-30,https://www.sec.gov/Archives/edgar/data/356037/000035603725000065/cspi-20250930x10k.htm
+CSPI,CSP INC /MA/,LOWELL,Services-Computer Integrated Systems Design,79061000.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/356037/000110465926139238/cspi-20260930x10k.htm
 ULBI,ULTRALIFE CORP,NEWARK,"Miscellaneous Electrical Machinery, Equipment & Supplies",78835000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/875657/000143774926009385/ulbi20251231_10k.htm
 PACB,"PACIFIC BIOSCIENCES OF CALIFORNIA, INC.",MENLO PARK,Laboratory Analytical Instruments,78626000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1299130/000129913026000034/pacb-20251231.htm
 SOARW,"Volato Group, Inc.",CHAMBLEE,"Air Transportation, Nonscheduled",78559000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1853070/000162828026017343/soar-20251231.htm
@@ -3255,7 +3256,7 @@ CBAT,"CBAK Energy Technology, Inc.",DALIAN,"Miscellaneous Electrical Machinery, 
 BXMT,"BLACKSTONE MORTGAGE TRUST, INC.",NEW YORK,Real Estate Investment Trusts,58258000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1061630/000106163026000009/bxmt-20251231.htm
 WASH,WASHINGTON TRUST BANCORP INC,WESTERLY,State Commercial Banks,57744000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/737468/000073746826000034/wash-20251231.htm
 AYTU,"AYTU BIOPHARMA, INC",DENVER,Pharmaceutical Preparations,57570000.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1385818/000143774926030908/aytu20260630_10k.htm
-SCCE,Sachem Capital Corp.,BRANFORD,Real Estate Investment Trusts,57500000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1682220/000168222026000014/sach-20251231.htm
+SCCG,Sachem Capital Corp.,BRANFORD,Real Estate Investment Trusts,57500000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1682220/000168222026000014/sach-20251231.htm
 POM,POMDOCTOR Ltd,GUANGZHOU,Retail-Miscellaneous Retail,57187079.0,N/A,
 EJH,E-Home Household Service Holdings Ltd,"CANGSHAN DISTRICT, FUZHOU CITY",Services-Miscellaneous Repair Services,57147358.0,N/A,
 SURG,"SurgePays, Inc.",BARTLETT,Telephone Communications (No Radiotelephone),56962920.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1392694/000149315226016889/form10-k.htm
@@ -3298,7 +3299,7 @@ BAP,CREDICORP LTD,HAMILTON,"Commercial Banks, NEC",53000000.0,N/A,
 CTM,"Castellum, Inc.",VIENNA,Services-Management Consulting Services,52866001.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1877939/000187793926000016/ctm-20251231.htm
 AXR,AMREP CORP.,HAVERTOWN,Land Subdividers & Developers (No Cemeteries),52847000.0,2026-04-30,https://www.sec.gov/Archives/edgar/data/6207/000110465926086659/axr-20260430x10k.htm
 APYX,Apyx Medical Corp,CLEARWATER,Surgical & Medical Instruments & Apparatus,52844000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/719135/000143774926007471/apyx20251231_10k.htm
-CUEN,Cuentas Inc.,MIAMI BEACH,Wholesale-Groceries & Related Products,52773342.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1424657/000121390026046789/ea0286049-10k_cuentas.htm
+CUENW,Cuentas Inc.,MIAMI BEACH,Wholesale-Groceries & Related Products,52773342.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1424657/000121390026046789/ea0286049-10k_cuentas.htm
 PLX,"Protalix BioTherapeutics, Inc.",HACKENSACK,"Biological Products, (No Diagnostic Substances)",52744000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1006281/000110465926029858/plx-20251231x10k.htm
 IRIX,IRIDEX CORP,MOUNTAIN VIEW,Electromedical & Electrotherapeutic Apparatus,52675000.0,2026-01-03,https://www.sec.gov/Archives/edgar/data/1006045/000119312526140194/irix-20260103.htm
 FOXXW,Foxx Development Holdings Inc.,AUSTIN,Computer Communications Equipment,52584432.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/2013807/000121390026104028/ea0305072-10k_foxx.htm
@@ -3565,7 +3566,7 @@ EYPT,"EyePoint, Inc.",WATERTOWN,Laboratory Analytical Instruments,31371000.0,202
 IZEA,"IZEA Worldwide, Inc.",ORLANDO,Services-Advertising,31237853.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1495231/000149523126000010/izea-20251231.htm
 PEVM,PHOENIX MOTOR INC.,ONTARIO,Truck & Bus Bodies,31154000.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1879848/000164117225013062/form10-k.htm
 STFS,Star Fashion Culture Holdings Ltd,"XIAMEN CITY, FUJIAN PROVINCE",Services-Advertising,30977491.0,N/A,
-RFIL,R F INDUSTRIES LTD,SAN DIEGO,Electronic Connectors,30964000.0,2025-10-31,https://www.sec.gov/Archives/edgar/data/740664/000143774926001268/rfil20251031_10k.htm
+RFIL,R F INDUSTRIES LTD,SAN DIEGO,Electronic Connectors,30964000.0,2026-10-31,https://www.sec.gov/Archives/edgar/data/740664/000143774926040450/rfil20261031_10k.htm
 FWDI,"Forward Industries, Inc.",HAUPPAUGE,Finance Services,30910506.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/38264/000168316826009669/forward_i10k-093026.htm
 FHTX,Foghorn Therapeutics Inc.,CAMBRIDGE,Pharmaceutical Preparations,30909000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1822462/000162828026016814/fhtx-20251231.htm
 GLXZ,"Galaxy Gaming, Inc.",LAS VEGAS,Services-Amusement & Recreation Services,30873552.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/13156/000119312526129503/glxz-20251231.htm
@@ -3694,7 +3695,7 @@ ASPI,ASP Isotopes Inc.,DALLAS,Miscellaneous Chemical Products,23849000.0,2025-12
 CRWS,CROWN CRAFTS INC,GONZALES,"Broadwoven Fabric Mills, Cotton",23743000.0,2026-03-29,https://www.sec.gov/Archives/edgar/data/25895/000143774926021496/crws20260329_10k.htm
 BMNM,"BIMINI CAPITAL MANAGEMENT, INC.",VERO BEACH,Real Estate Investment Trusts,23703663.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1275477/000143774926008139/bcmi20251231_10k.htm
 PMNT,Perfect Moment Ltd.,NEW YORK,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,23603000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/1849221/000149315226030418/form10-k.htm
-CHMI-PB,Cherry Hill Mortgage Investment Corp,TINTON FALLS,Real Estate Investment Trusts,23570000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1571776/000114036126008094/ef20060666_10k.htm
+CHMI-PA,Cherry Hill Mortgage Investment Corp,TINTON FALLS,Real Estate Investment Trusts,23570000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1571776/000114036126008094/ef20060666_10k.htm
 FFTT,Masonglory Ltd,"KOWLOON, HONG KONG",Construction - Special Trade Contractors,23555839.0,N/A,
 RUBI,Rubico Inc.,ATHENS,Water Transportation,23523000.0,N/A,
 KOSS,KOSS CORP,MILWAUKEE,Household Audio & Video Equipment,23515441.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/56701/000005670126000034/koss-20260630x10k.htm
@@ -4031,7 +4032,7 @@ CBIO,"CRESCENT BIOPHARMA, INC.",WALTHAM,Pharmaceutical Preparations,10844000.0,2
 CSWC,CAPITAL SOUTHWEST CORP,DALLAS,,10835000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/17313/000001731326000035/cswc-20260331.htm
 GABC,"GERMAN AMERICAN BANCORP, INC.",JASPER,State Commercial Banks,10813000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/714395/000071439526000011/gabc-20251231.htm
 CDNL,Cardinal Infrastructure Group Inc.,RALEIGH,Heavy Construction Other Than Bldg Const - Contractors,10804000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2079999/000119312526120014/cdnl-20251231.htm
-ONFOP,"Onfolio Holdings, Inc",WILMINGTON,Services-Computer Processing & Data Preparation,10730218.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1825452/000165495426003083/onfo_10k.htm
+ONFOW,"Onfolio Holdings, Inc",WILMINGTON,Services-Computer Processing & Data Preparation,10730218.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1825452/000165495426003083/onfo_10k.htm
 QBAK,QUALSTAR CORP,CAMARILLO,Magnetic & Optical Recording Media,10641000.0,2019-12-31,https://www.sec.gov/Archives/edgar/data/758938/000143774920005631/qbak20191231_10k.htm
 SAIHW,SAIHEAT Ltd,NEW YORK,Finance Services,10638000.0,2021-12-31,https://www.sec.gov/Archives/edgar/data/1847075/000141057822000171/tugc-20211231x10k.htm
 PODC,"PodcastOne, Inc.",BEVERLY HILLS,"Services-Computer Programming, Data Processing, Etc.",10637000.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/1940177/000143774926021988/podc20260331_10k.htm
@@ -4124,8 +4125,9 @@ IFBD,"Infobird Co., Ltd",N.T. HONG KONG,Services-Prepackaged Software,8706740.0,
 NNNN,Anbio Biotechnology,FRANKFURT AM MAIN,In Vitro & In Vivo Diagnostic Substances,8646844.0,N/A,
 EXDW,"Exceed World, Inc.",OSAKA,Services-Educational Services,8624951.0,2025-09-30,https://www.sec.gov/Archives/edgar/data/1634293/000163429326000002/exceed_10k25o.htm
 IMPM,IMPAC MORTGAGE HOLDINGS INC,NEWPORT BEACH,Real Estate Investment Trusts,8595000.0,2022-12-31,https://www.sec.gov/Archives/edgar/data/1000298/000155837023004051/imh-20221231x10k.htm
+INHD,INNO HOLDINGS INC.,BROOKSHIRE,"Retail-Retail Stores, NEC",8585740.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/form10-k.htm
 CBIH,"Cannabis Bioscience International Holdings, Inc.",HOUSTON,Services-Commercial Physical & Biological Research,8572662.0,2025-05-31,https://www.sec.gov/Archives/edgar/data/1411057/000168316825007174/cannabisbio_i10k-053125.htm
-JBDI,JBDI Holdings Ltd,SINGAPORE,"Metal Shipping Barrels, Drums, Kegs & Pails",8523000.0,N/A,
+ZYMX,JBDI Holdings Ltd,SINGAPORE,"Metal Shipping Barrels, Drums, Kegs & Pails",8523000.0,N/A,
 PTNM,Pitanium Ltd,HONG KONG,"Perfumes, Cosmetics & Other Toilet Preparations",8476554.0,N/A,
 KTEL,"KonaTel, Inc.",PLANO,"Communications Services, NEC",8452885.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/845819/000149315226017104/form10-k.htm
 SODI,SOLITRON DEVICES INC,WEST PALM BEACH,Semiconductors & Related Devices,8395000.0,2026-02-28,https://www.sec.gov/Archives/edgar/data/91668/000143774926018779/sodi20260225_10k.htm
@@ -4193,7 +4195,7 @@ HRBR,"HARBOR DIVERSIFIED, INC.",APPLETON,"Air Transportation, Scheduled",7307000
 TAYD,"TAYLOR DEVICES, INC.",NORTH TONAWANDA,"General Industrial Machinery & Equipment, NEC",7300239.0,2026-05-31,https://www.sec.gov/Archives/edgar/data/96536/000137647426000567/tayd-20260531_10k.htm
 FBYDW,"Falcon's Beyond Global, Inc.",ORLANDO,Services-Miscellaneous Amusement & Recreation,7289000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1937987/000119312526131874/fbyd-20251231.htm
 GSIW,Garden Stage Ltd,CENTRAL,"Security & Commodity Brokers, Dealers, Exchanges & Services",7278837.0,N/A,
-QETAU,Quetta Acquisition Corp,NEW YORK,Blank Checks,7268992.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1978528/000149315226018655/form10-k.htm
+QETAR,Quetta Acquisition Corp,NEW YORK,Blank Checks,7268992.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1978528/000149315226018655/form10-k.htm
 SKG,SMART KREATE GROUP Ltd,HONG KONG,Arrangement of  Transportation of  Freight & Cargo,7268992.0,N/A,
 SGTM,"Sustainable Green Team, Ltd.",ASTATULA,Agricultural Services,7262676.0,N/A,
 OVID,Ovid Therapeutics Inc.,NEW YORK,Pharmaceutical Preparations,7252000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1636651/000162828026019438/ovid-20251231.htm
@@ -4254,7 +4256,7 @@ MSN,EMERSON RADIO CORP,PARSIPPANY,Household Audio & Video Equipment,6310000.0,20
 POLA,"Polar Power, Inc.",GARDENA,"Miscellaneous Electrical Machinery, Equipment & Supplies",6304000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1622345/000149315226016671/form10-k.htm
 SOTK,SONO TEK CORP,MILTON,"Special Industry Machinery, NEC",6303000.0,2026-02-28,https://www.sec.gov/Archives/edgar/data/806172/000117152026000113/eps12623_sotk.htm
 BKYI,BIO KEY INTERNATIONAL INC,HOLMDEL,Services-Prepackaged Software,6302984.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1019034/000143774926020446/bkyi20251231c_10k.htm
-XTKGF,"X3 Holdings Co., Ltd.",SINGAPORE,Services-Computer Programming Services,6292009.0,N/A,
+XTKGD,"X3 Holdings Co., Ltd.",SINGAPORE,Services-Computer Programming Services,6292009.0,N/A,
 ANPA,Rich Sparkle Holdings Ltd,HONG KONG,Services-Miscellaneous Business Services,6249472.0,N/A,
 XRN-PB,Global Medical REIT Inc.,BETHESDA,Real Estate Investment Trusts,6239000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1533615/000110465926021956/xrn-20251231x10k.htm
 EUBG,ENTREPRENEUR UNIVERSE BRIGHT GROUP,XI'AN,Services-Management Consulting Services,6238926.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1171326/000121390026035969/ea0282257-10k_entrepreneur.htm
@@ -4310,7 +4312,7 @@ KITTW,"Nauticus Robotics, Inc.",WEBSTER,"General Industrial Machinery & Equipmen
 CPTP,CAPITAL PROPERTIES INC /RI/,PROVIDENCE,"Lessors of  Real Property, NEC",5247000.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/202947/000095017025016420/cptp-20241231.htm
 PDYN,Palladyne AI Corp.,SALT LAKE CITY,Services-Prepackaged Software,5246000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1826681/000119312526092443/pdyn-20251231.htm
 EPSN,Epsilon Energy Ltd.,HOUSTON,Crude Petroleum & Natural Gas,5219194.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1726126/000110465926035794/epsn-20251231x10k.htm
-OMH,Ohmyhome Ltd,JACKSON,Real Estate Agents & Managers (For Others),5216078.0,N/A,
+OMSW,Ohmyhome Ltd,JACKSON,Real Estate Agents & Managers (For Others),5216078.0,N/A,
 QURE,uniQure N.V.,AMSTERDAM,Pharmaceutical Preparations,5196000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1590560/000110465926021898/qure-20251231x10k.htm
 RBB,RBB Bancorp,LOS ANGELES,State Commercial Banks,5167000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1499422/000143774926007387/rbb20251231_10k.htm
 ACCL,Acco Group Holdings Ltd,HONG KONG,Services-Management Consulting Services,5135210.0,N/A,
@@ -4355,7 +4357,7 @@ PRME,"Prime Medicine, Inc.",CAMBRIDGE,"Biological Products, (No Diagnostic Subst
 CNET,ZW Data Action Technologies Inc.,"HAIDIAN DISTRICT, BEIJING","Services-Computer Programming, Data Processing, Etc.",4614000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1376321/000117184326002058/cnet20251231_10k.htm
 FSBW,"FS Bancorp, Inc.",MOUNTLAKE TERRACE,"Savings Institutions, Not Federally Chartered",4612000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1530249/000143774926008243/fsbw20251231_10k.htm
 SPPL,SIMPPLE LTD.,SINGAPORE,Services-Facilities Support Management Services,4594433.0,N/A,
-IA,INNOVATIVE SOLUTIONS & SUPPORT INC,EXTON,Services-Computer Programming Services,4589824.0,2025-09-30,https://www.sec.gov/Archives/edgar/data/836690/000110465925123847/issc-20250930x10k.htm
+IA,INNOVATIVE SOLUTIONS & SUPPORT INC,EXTON,Services-Computer Programming Services,4589824.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/836690/000110465926139726/issc-20260930x10k.htm
 CXAIW,CXApp Inc.,PALO ALTO,Services-Prepackaged Software,4583000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1820875/000182912626002840/cxappinc_10k.htm
 NXNVW,NEXTNAV INC.,RESTON,"Search, Detection, Navigation, Guidance, Aeronautical Sys",4573000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1865631/000155485526000328/nn-20251231.htm
 CDIX,Cardiff Lexington Corp,LAS VEGAS,Services-Offices & Clinics of  Doctors of  Medicine,4541142.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/811222/000168316826001639/cardiff_i10k-123125.htm
@@ -4522,7 +4524,6 @@ WORX,SCWorx Corp.,MIDDLETON,Services-Computer Processing & Data Preparation,2877
 STEK,Stemtech Corp,NAPLES,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",2876380.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1511820/000168316826004395/stemtech_i10k-123125.htm
 GCTS-WT,"GCT Semiconductor Holding, Inc.",SAN JOSE,Semiconductors & Related Devices,2866000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1851961/000119312526124183/gcts-20251231.htm
 UPB,"Upstream Bio, Inc.",WALTHAM,Pharmaceutical Preparations,2854000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2022626/000119312526126188/upb-20251231.htm
-INHD,INNO HOLDINGS INC.,BROOKSHIRE,"Retail-Retail Stores, NEC",2846250.0,2025-09-30,https://www.sec.gov/Archives/edgar/data/1961847/000149315225027805/form10-k.htm
 XNDU,Xanadu Quantum Technologies Ltd,TORONTO,Electronic Computers,2832000.0,N/A,
 SEQC,"SeeQC, Inc.",ELMSFORD,Services-Computer Processing & Data Preparation,2828000.0,N/A,
 EDVA,"SPLASH BEVERAGE GROUP, INC.",FORT LAUDERDALE,Beverages,2827393.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1553788/000173112226000577/e7552_10-k.htm
@@ -4599,7 +4600,7 @@ GXXM,"GEX MANAGEMENT, INC.",DALLAS,Services-Management Consulting Services,20955
 LCTC,"Lifeloc Technologies, Inc",WHEAT RIDGE,Laboratory Analytical Instruments,2087326.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1493137/000107997326000376/lctc_10k-123125.htm
 ABTC,American Bitcoin Corp.,MIAMI,Finance Services,2082553.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1755953/000119312526127278/abtc-20251231.htm
 GRNQ,Greenpro Capital Corp.,59200 KUALA LUMPUR,Services-Management Consulting Services,2073557.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1597846/000149315226013446/form10-k.htm
-SUPA,"Super League Enterprise, Inc.",SANTA MONICA,Services-Computer Integrated Systems Design,2064000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1621672/000143774926010734/slgg20251231_10k.htm
+SUPA,"Super League Enterprise, Inc.",SANTA MONICA,Finance Services,2064000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1621672/000143774926010734/slgg20251231_10k.htm
 INVLQ,"Innventure, Inc.",ORLANDO,Blank Checks,2056000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2001557/000200155726000060/innv-20251231.htm
 ELPW,Elong Power Holding Ltd.,BEIJING,"Miscellaneous Electrical Machinery, Equipment & Supplies",2053466.0,N/A,
 AIDX,"20/20 Biolabs, Inc.",ROCKVILLE,Services-Testing Laboratories,2045133.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1139685/000121390026037667/ea0283134-10k_2020bio.htm
@@ -4725,6 +4726,7 @@ REEAF,REE Automotive Ltd.,KIBBUTZ GLIL-YAM,Motor Vehicles & Passenger Car Bodies
 CTNT,CHEETAH NET SUPPLY CHAIN SERVICE INC.,IRVINE,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies,1288536.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1951667/000110465926032699/ctnt-20251231x10k.htm
 AWCA,"Awaysis Capital, Inc.",MIRAMAR,Opeators of  Nonresidential Buildings,1286305.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1021917/000149315226047301/form10-k.htm
 LODE,Comstock Inc.,VIRGINIA CITY,Industrial Organic Chemicals,1274449.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1120970/000143774926009589/lode20251231_10k.htm
+GAHC,"Global Arena Holding, Inc.",NEW YORK,Services-Prepackaged Software,1273504.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1138724/000149315226037140/form10-k.htm
 BYAH,"Park Ha Biological Technology Co., Ltd.",WUXI CITY,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",1257689.0,N/A,
 PETZ,"TDH Holdings, Inc.","CHAOYANG DISTRICT, BEIJING",Real Estate Agents & Managers (For Others),1251259.0,N/A,
 RAJAF,"Cordyceps Sunshine Biotech Holdings Co., Ltd.",TAIPEI CITY,Medicinal Chemicals & Botanical Products,1245348.0,N/A,
@@ -5176,7 +5178,7 @@ EAIQ,"FAST CASUAL CONCEPTS, INC.",GROVE CITY,Retail-Eating & Drinking Places,657
 HNOI,"HNO International, Inc.",MURRIETA,Metal Mining,65561.0,2025-10-31,https://www.sec.gov/Archives/edgar/data/1342916/000134291626000008/hnoi10k.htm
 INO,"INOVIO PHARMACEUTICALS, INC.",PLYMOUTH MEETING,Pharmaceutical Preparations,65343.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1055726/000105572626000008/ino-20251231.htm
 ATOM,Atomera Inc,LOS GATOS,Semiconductors & Related Devices,65000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1420520/000168316826001291/atomera_i10k-123125.htm
-TGHL,GrowHub Ltd,SINGAPORE,Services-Computer Processing & Data Preparation,64574.0,N/A,
+TGHLF,GrowHub Ltd,SINGAPORE,Services-Computer Processing & Data Preparation,64574.0,N/A,
 CNTB,Connect Biopharma Holdings Ltd,SAN DIEGO,Pharmaceutical Preparations,64000.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1835268/000183526826000013/cntb-20251231.htm
 FABC,"StableX Technologies, Inc.",ROUND ROCK,"Communications Services, NEC",63777.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1086745/000149315226013650/form10-k.htm
 TFLM,Tofla Megaline Inc.,ATLANTA,Services-Prepackaged Software,63700.0,2024-07-31,https://www.sec.gov/Archives/edgar/data/1885849/000188584924000015/tflm10k31jul24.htm
@@ -5341,7 +5343,7 @@ MTTCF,Steakholder Foods Ltd.,REHOVOT,Food and Kindred Products,10000.0,N/A,
 MMEX,MMEX Resources Corp,FORT STOCKTON,Services-Allied To Motion Picture Production,10000.0,2026-04-30,https://www.sec.gov/Archives/edgar/data/1440799/000147793226004593/mmex_10k.htm
 LTESF,Leet INC.,PETALING JAYA,Services-Prepackaged Software,9842.0,N/A,
 BASA,"BASANITE, INC.",NEW HAVEN,Miscellaneous Manufacturing Industries,9664.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1448705/000107997325000548/basa_10k.htm
-OMEX,ODYSSEY MARINE EXPLORATION INC,TAMPA,Water Transportation,9327.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/798528/000119312526134584/omex-20251231.htm
+AOMC,ODYSSEY MARINE EXPLORATION INC,TAMPA,Water Transportation,9327.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/798528/000119312526134584/omex-20251231.htm
 CYPA,Growth Stalk Holdings Corp,SEMINOLE,Agricultural Production-Crops,8900.0,N/A,
 OKMN,"OKMIN RESOURCES, INC.",ENCINO,Crude Petroleum & Natural Gas,8859.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1848334/000140025326000019/okmn_10k-063026.htm
 SMIO,Somitos Corp.,TBILISI,Services-Educational Services,8442.0,2026-05-31,https://www.sec.gov/Archives/edgar/data/2074643/000168316826004903/somitos_i10k-053126.htm
@@ -5468,7 +5470,7 @@ GLD,SPDR GOLD TRUST,NEW YORK,Commodity Contracts Brokers & Dealers,0.0,2026-09-3
 SNYNF,Sanofi,PARIS,Pharmaceutical Preparations,0.0,N/A,
 IBN,ICICI BANK LTD,MUMBAI,"Commercial Banks, NEC",0.0,N/A,
 GLAXF,GSK plc,LONDON,Pharmaceutical Preparations,0.0,N/A,
-BNKU,BANK OF MONTREAL /CAN/,TORONTO,"Commercial Banks, NEC",0.0,N/A,
+FLYU,BANK OF MONTREAL /CAN/,TORONTO,"Commercial Banks, NEC",0.0,N/A,
 ITUB,Itau Unibanco Holding S.A.,SAO PAULO,State Commercial Banks,0.0,N/A,
 BNS,BANK OF NOVA SCOTIA,TORONTO,State Commercial Banks,0.0,N/A,
 NU,Nu Holdings Ltd.,"SAO PAULO, SP",Finance Services,0.0,N/A,
@@ -5526,7 +5528,7 @@ KEP,KOREA ELECTRIC POWER CORP,NAJU-SI,Electric Services,0.0,N/A,
 SYF-PB,Synchrony Financial,STAMFORD,Finance Services,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1601712/000160171226000006/syf-20251231.htm
 PAASF,PAN AMERICAN SILVER CORP,VANCOUVER,Gold and Silver Ores,0.0,N/A,
 RSNHF,RESONA HOLDINGS INC,"KOTO-KU, TOKYO",,0.0,N/A,
-RF-PF,REGIONS FINANCIAL CORP,BIRMINGHAM,National Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1281761/000128176126000019/rf-20251231.htm
+RF-PE,REGIONS FINANCIAL CORP,BIRMINGHAM,National Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1281761/000128176126000019/rf-20251231.htm
 FUJIF,FUJI PHOTO FILM CO LTD /FI,TOKYO JAPAN 106,,0.0,N/A,
 SQM,CHEMICAL & MINING CO OF CHILE INC,SANTIAGO CHILE,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),0.0,N/A,
 GELYF,Geely Automobile Holdings Limited/ADR,NEW YORK,,0.0,N/A,
@@ -5586,7 +5588,7 @@ YMM,Full Truck Alliance Co. Ltd.,NANJING,Services-Prepackaged Software,0.0,N/A,
 BPYPP,Brookfield Property Partners L.P.,HAMILTON,Real Estate,0.0,N/A,
 SSB,SouthState Bank Corp,WINTER HAVEN,State Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/764038/000110465926017884/ssb-20251231x10k.htm
 ARE,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",PASADENA,Real Estate Investment Trusts,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1035443/000103544326000013/are-20251231.htm
-FNMAS,FEDERAL NATIONAL MORTGAGE ASSOCIATION FANNIE MAE,WASHINGTON,Federal & Federally-Sponsored Credit Agencies,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/310522/000031052226000015/fnm-20251231.htm
+FNMAH,FEDERAL NATIONAL MORTGAGE ASSOCIATION FANNIE MAE,WASHINGTON,Federal & Federally-Sponsored Credit Agencies,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/310522/000031052226000015/fnm-20251231.htm
 KLAR,Klarna Group plc,LONDON,Finance Services,0.0,N/A,
 UMBFO,UMB FINANCIAL CORP,KANSAS CITY,National Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/101382/000119312526076496/umbf-20251231.htm
 SPIWF,SPIE SA/ADR,ILE-DE-FRANCE,,0.0,N/A,
@@ -5667,7 +5669,7 @@ OZKAP,Bank OZK,LITTLE ROCK,,0.0,N/A,
 PPENF,Pampa Energy Inc.,CITY OF BUENOS AIRES,Electric Services,0.0,N/A,
 XJNGF,"Xinjiang Goldwind Science & Technology Co., Ltd./ADR",BEIJING,,0.0,N/A,
 NWSZF,CTF Services Ltd,KOWLOON,,0.0,N/A,
-FMCCT,FEDERAL HOME LOAN MORTGAGE CORP,MCLEAN,Federal & Federally-Sponsored Credit Agencies,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1026214/000102621426000021/fmcc-20251231.htm
+FMCCI,FEDERAL HOME LOAN MORTGAGE CORP,MCLEAN,Federal & Federally-Sponsored Credit Agencies,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1026214/000102621426000021/fmcc-20251231.htm
 SGHC,Super Group (SGHC) Ltd,ST. PETER PORT,Services-Miscellaneous Amusement & Recreation,0.0,N/A,
 APGE,"Apogee Therapeutics, Inc.",WALTHAM,"Biological Products, (No Diagnostic Substances)",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1974640/000197464026000002/apge-20251231.htm
 PTXAF,PT XLSMART Telecom Sejahtera Tbk/ADR,NEW YORK,American Depositary Receipts,0.0,N/A,
@@ -5869,7 +5871,7 @@ CET,CENTRAL SECURITIES CORP,NEW YORK,,0.0,N/A,
 KOD,Kodiak Sciences Inc.,PALO ALTO,"Biological Products, (No Diagnostic Substances)",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1468748/000119312526134887/kod-20251231.htm
 VET,VERMILION ENERGY INC.,CALGARY,Crude Petroleum & Natural Gas,0.0,N/A,
 BTT,BlackRock Municipal 2030 Target Term Trust,WILMINGTON,,0.0,N/A,
-EFC-PD,Ellington Financial Inc.,Greenwich,Real Estate,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1411342/000162828026013279/efc-20251231.htm
+EFC-PC,Ellington Financial Inc.,Greenwich,Real Estate,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1411342/000162828026013279/efc-20251231.htm
 SCZM,Santacruz Silver Mining Ltd.,NUEVO LEON,Gold and Silver Ores,0.0,N/A,
 BY,"BYLINE BANCORP, INC.",CHICAGO,State Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1702750/000119312526083194/by-20251231.htm
 HYT,"BLACKROCK CORPORATE HIGH YIELD FUND, INC.",WILMINGTON,,0.0,N/A,
@@ -5892,7 +5894,7 @@ NAK,NORTHERN DYNASTY MINERALS LTD,VANCOUVER,Gold and Silver Ores,0.0,N/A,
 LAR,Lithium Argentina AG,ZUG,Metal Mining,0.0,N/A,
 NEXT,NextDecade Corp,HOUSTON,Natural Gas Transmisison & Distribution,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1612720/000161272026000009/next-20251231.htm
 SFDMF,Shanghai Fudan Microelectronics Co Limited/ADR/,NEW YORK,American Depositary Receipts,0.0,N/A,
-OXLCL,Oxford Lane Capital Corp.,GREENWICH,,0.0,N/A,
+OXLCN,Oxford Lane Capital Corp.,GREENWICH,,0.0,N/A,
 PSEC-PA,PROSPECT CAPITAL CORP,NEW YORK,,0.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1287032/000128703226000269/psec-20260630.htm
 IMTX,Immatics N.V.,TUBINGEN,"Biological Products, (No Diagnostic Substances)",0.0,N/A,
 MNYFF,"Money Forward, Inc./ADR",TOKYO,,0.0,N/A,
@@ -6132,7 +6134,7 @@ BME,BlackRock Health Sciences Trust,WILMINGTON,,0.0,N/A,
 KREF-PA,KKR Real Estate Finance Trust Inc.,NEW YORK,Real Estate Investment Trusts,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1631596/000162828026005092/kref-20251231.htm
 CCAP,"Crescent Capital BDC, Inc.",LOS ANGELES,,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1633336/000119312526071922/ccap-20251231.htm
 AROW,ARROW FINANCIAL CORP,GLENS FALLS,National Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/717538/000071753826000037/arow-20251231.htm
-EVTWF,Vertical Aerospace Ltd.,BRISTOL,Aircraft,0.0,N/A,
+EVAWF,Vertical Aerospace Ltd.,BRISTOL,Aircraft,0.0,N/A,
 BLW,BLACKROCK Ltd DURATION INCOME TRUST,WILMINGTON,,0.0,N/A,
 VKQ,Invesco Municipal Trust,ATLANTA,,0.0,N/A,
 VCV,Invesco California Value Municipal Income Trust,ATLANTA,,0.0,N/A,
@@ -6249,7 +6251,7 @@ GBAB,Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust,CHICAGO,,0.
 BRBI,BRBI BR Partners S.A.,SAO PAULO,Finance Services,0.0,N/A,
 LEO,"BNY MELLON STRATEGIC MUNICIPALS, INC.",NEW YORK,,0.0,N/A,
 EAD,ALLSPRING INCOME OPPORTUNITIES FUND,CHARLOTTE,,0.0,N/A,
-WRLWF,West Red Lake Gold Mines Ltd.,VANCOUVER,,0.0,N/A,
+WRLRF,West Red Lake Gold Mines Ltd.,VANCOUVER,,0.0,N/A,
 XRPNU,Armada Acquisition Corp. II,"CARMANA BAY, GRAND CAYMAN",Blank Checks,0.0,2025-09-30,https://www.sec.gov/Archives/edgar/data/2044009/000119312525308177/d66244d10k.htm
 PDLB,"Ponce Financial Group, Inc.",BRONX,"Savings Institution, Federally Chartered",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1874071/000119312526104610/pdlb-20251231.htm
 OBT,"Orange County Bancorp, Inc. /DE/",MIDDLETOWN,State Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1754226/000110465926028308/obt-20251231x10k.htm
@@ -6280,14 +6282,14 @@ VLOSU,M3-Brigade Acquisition V Corp.,NEW YORK,Blank Checks,0.0,2025-12-31,https:
 TACOW,Berto Acquisition Corp.,LAS VEGAS,Engines & Turbines,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2033122/000182912626002856/bertoacquisition_10k.htm
 PNNT,PENNANTPARK INVESTMENT CORP,NEW YORK,,0.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/1383414/000119312526472328/pnnt-20260930.htm
 MYN,"BLACKROCK MUNIYIELD NEW YORK QUALITY FUND, INC.",WILMINGTON,,0.0,N/A,
-WENNW,WEN Acquisition Corp,OAKLAND,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2057043/000121390026034867/ea0283367-10k_wenacquisi.htm
+WENNU,WEN Acquisition Corp,OAKLAND,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2057043/000121390026034867/ea0283367-10k_wenacquisi.htm
 DBO,Invesco DB Oil Fund,DOWNERS GROVE,Commodity Contracts Brokers & Dealers,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1383058/000119312526083549/dbo-20251231.htm
 TECX,"Tectonic Therapeutic, Inc.",WATERTOWN,"Biological Products, (No Diagnostic Substances)",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1681087/000119312526076793/tecx-20251231.htm
 RC-PE,Ready Capital Corp,NEW YORK,Real Estate Investment Trusts,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1527590/000162828026013256/rc-20251231.htm
 PFL,PIMCO INCOME STRATEGY FUND,NEW YORK,,0.0,N/A,
 HIX,WESTERN ASSET HIGH INCOME FUND II INC.,NEW YORK,,0.0,N/A,
 SCGX,SAXON CAPITAL GROUP INC,SCOTTSDALE,Crude Petroleum & Natural Gas,0.0,2008-05-16,https://www.sec.gov/Archives/edgar/data/1277575/000137774208000030/form10k_2007.htm
-SAJ,SARATOGA INVESTMENT CORP.,NEW YORK,,0.0,2026-02-28,https://www.sec.gov/Archives/edgar/data/1377936/000121390026052176/ea0283348-10k_saratoga.htm
+SAY,SARATOGA INVESTMENT CORP.,NEW YORK,,0.0,2026-02-28,https://www.sec.gov/Archives/edgar/data/1377936/000121390026052176/ea0283348-10k_saratoga.htm
 EDD,"Morgan Stanley Emerging Markets Domestic Debt Fund, Inc.",NEW YORK,,0.0,N/A,
 ELLO,Ellomay Capital Ltd.,TEL AVIV,Electric Services,0.0,N/A,
 VGZ,VISTA GOLD CORP,ENGLEWOOD,Gold and Silver Ores,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/783324/000078332426000009/vgz-20251231x10k.htm
@@ -6374,8 +6376,8 @@ MLACR,Mountain Lake Acquisition Corp.,INCLINE VILLAGE,Blank Checks,0.0,2025-12-3
 SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,CHICAGO,,0.0,N/A,
 DRDBW,Roman DBDR Acquisition Corp. II,BOCA RATON,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2032528/000110465926023575/drdb-20251231x10k.htm
 FERAU,Fifth Era Acquisition Corp I,TIBURON,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2025401/000121390026037410/ea0283788-10k_fifthera1.htm
-SZZLU,Sizzle Acquisition Corp. II,WASHINGTON,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2030663/000121390026027095/ea0280549-10k_sizzleacq2.htm
-TVACW,Texas Ventures Acquisition III Corp,HOUSTON,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2033991/000110465926043863/tva-20251231x10k.htm
+SZZLR,Sizzle Acquisition Corp. II,WASHINGTON,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2030663/000121390026027095/ea0280549-10k_sizzleacq2.htm
+TVACU,Texas Ventures Acquisition III Corp,HOUSTON,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2033991/000110465926043863/tva-20251231x10k.htm
 ARDC,"Ares Dynamic Credit Allocation Fund, Inc.",LOS ANGELES,,0.0,N/A,
 PACHU,Pioneer Acquisition I Corp,BROOKLYN,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2040381/000182912626002737/pioneeracq1_10k.htm
 OBAWW,Oxley Bridge Acquisition Ltd,CENTRAL HONG KONG,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2034313/000121390026036390/ea0282755-10k_oxley.htm
@@ -6395,7 +6397,7 @@ MXF,MEXICO FUND INC,COLUMBIA,,0.0,N/A,
 RFMZ,"RiverNorth Flexible Municipal Income Fund II, Inc.",WEST PALM BEACH,,0.0,N/A,
 AFB,ALLIANCEBERNSTEIN NATIONAL MUNICIPAL INCOME FUND,NEW YORK,,0.0,N/A,
 VCICW,Vine Hill Capital Investment Corp.,FORT LAUDERDALE,"Security Brokers, Dealers & Flotation Companies",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2025396/000121390026035615/ea0282788-10k_vinehill.htm
-POLEW,Andretti Acquisition Corp. II,INDIANAPOLIS,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2025341/000121390026033562/ea0279112-10k_andretti2.htm
+POLEU,Andretti Acquisition Corp. II,INDIANAPOLIS,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2025341/000121390026033562/ea0279112-10k_andretti2.htm
 NECB,"NorthEast Community Bancorp, Inc./MD/",WHITE PLAINS,"Savings Institutions, Not Federally Chartered",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1847398/000110465926027566/necb-20251231x10k.htm
 HTFC,Horizon Technology Finance Corp,FARMINGTON,,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1487428/000143774926006636/hrzn20251231_10k.htm
 JACS,Jackson Acquisition Co II,ALPHARETTA,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2039058/000121390026032353/ea0274212-10k_jackson2.htm
@@ -6406,7 +6408,7 @@ TONT-UN,Graf Global Corp.,THE WOODLANDS,Services-Amusement & Recreation Services
 NGNE,Neurogene Inc.,NEW YORK,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1404644/000140464426000019/ngne-20251231.htm
 DSM,"BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",NEW YORK,,0.0,N/A,
 RAC-WT,Rithm Acquisition Corp.,NEW YORK,Blank Checks,0.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/2047497/000110465926137006/racun-20260930x10k.htm
-LPAAU,Launch One Acquisition Corp.,OAKLAND,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2015502/000121390026035527/ea0282898-10k_launch.htm
+LPAAW,Launch One Acquisition Corp.,OAKLAND,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2015502/000121390026035527/ea0282898-10k_launch.htm
 EFT,Eaton Vance Floating-Rate Income Trust,BOSTON,,0.0,N/A,
 NBH,NEUBERGER MUNICIPAL FUND INC.,NEW YORK,,0.0,N/A,
 UTKN,Universal Token,SAN SALVADOR,Finance Services,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1919182/000117152026000041/eps12516_utkn.htm
@@ -6470,7 +6472,7 @@ TMTSW,Spartacus Acquisition Corp. II,AUSTIN,Blank Checks,0.0,2025-12-31,https://
 BLFY,Blue Foundry Bancorp,RUTHERFORD,"Savings Institutions, Not Federally Chartered",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1846017/000162828026022338/blue-20251231.htm
 SAC-UN,Safeguard Acquisition Corp.,LAS VEGAS,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2082844/000121390026023746/ea0277185-10k_safeguard.htm
 AGXPF,SILVER X MINING CORP.,VANCOUVER,,0.0,N/A,
-SBXWF,SilverBox Corp IV,AUSTIN,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2015947/000110465926032193/sbxc-20251231x10k.htm
+SBXUF,SilverBox Corp IV,AUSTIN,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2015947/000110465926032193/sbxc-20251231x10k.htm
 OVLY,Oak Valley Bancorp,OAKDALE,State Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1431567/000143774926009757/ovly20251231_10k.htm
 ONEN,Hennessy Capital Investment Corp. VII,ZEPHYR COVE,Electric Services,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1846416/000149315226009187/form10-k.htm
 FCCO,FIRST COMMUNITY CORP /SC/,LEXINGTON,State Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/932781/000155278126000126/e26095_fcco-10k.htm
@@ -6482,7 +6484,7 @@ ERC,ALLSPRING MULTI-SECTOR INCOME FUND,CHARLOTTE,,0.0,N/A,
 WNEB,"Western New England Bancorp, Inc.",WESTFIELD,"Savings Institution, Federally Chartered",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1157647/000199937126005514/wneb-10k_123125.htm
 CFAC,Creative Future Acquisition Corp,GRAND CAYMAN,,0.0,N/A,
 FCT,FIRST TRUST SENIOR FLOATING RATE INCOME FUND II,WHEATON,,0.0,N/A,
-OACCU,Oaktree Acquisition Corp. III Life Sciences,LOS ANGELES,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2029769/000119312526126536/d82009d10k.htm
+OACCW,Oaktree Acquisition Corp. III Life Sciences,LOS ANGELES,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2029769/000119312526126536/d82009d10k.htm
 MCR,MFS CHARTER INCOME TRUST,BOSTON,,0.0,N/A,
 EOD,ALLSPRING GLOBAL DIVIDEND OPPORTUNITY FUND,CHARLOTTE,,0.0,N/A,
 MMT,MFS MULTIMARKET INCOME TRUST,BOSTON,,0.0,N/A,
@@ -6524,7 +6526,7 @@ DAAQU,Digital Asset Acquisition Corp.,PRINCETON,State Commercial Banks,0.0,2025-
 MBNKO,MEDALLION FINANCIAL CORP,NEW YORK,Finance Services,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1000209/000119312526100121/mfin-20251231.htm
 AXREF,AMARC RESOURCES LTD,VANCOUVER,Gold and Silver Ores,0.0,N/A,
 TDWDR,Tailwind 2.0 Acquisition Corp.,GREENWICH,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2076616/000121390026037639/ea0280507-10k_tailwind2.htm
-TWLVU,Twelve Seas Investment Co III/Cayman,LOS ANGELES,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2052243/000121390026036676/ea0283106-10k_twelve3.htm
+TWLVR,Twelve Seas Investment Co III/Cayman,LOS ANGELES,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2052243/000121390026036676/ea0283106-10k_twelve3.htm
 TSI,TCW STRATEGIC INCOME FUND INC,LOS ANGELES,,0.0,N/A,
 MDWD,MediWound Ltd.,YAVNE,Medicinal Chemicals & Botanical Products,0.0,N/A,
 AIRJW,AirJoule Technologies Corp.,RONAN,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1855474/000119312526133335/airj-20251231.htm
@@ -6773,7 +6775,7 @@ QSEAU,Quartzsea Acquisition Corp,NEW YORK,Blank Checks,0.0,2025-11-30,https://ww
 CGTX,COGNITION THERAPEUTICS INC,PURCHASE,"Biological Products, (No Diagnostic Substances)",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1455365/000110465926034880/cgtx-20251231x10k.htm
 MGYR,"Magyar Bancorp, Inc.",NEW BRUNSWICK,"Savings Institution, Federally Chartered",0.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/1337068/000117494726001055/mgyr-20260930.htm
 NIM,NUVEEN SELECT MATURITIES MUNICIPAL FUND,CHICAGO,,0.0,N/A,
-CHARR,Charlton Aria Acquisition Corp,MONTEREY,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2024459/000121390026061653/ea0292231-10k_charlton.htm
+CHARU,Charlton Aria Acquisition Corp,MONTEREY,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2024459/000121390026061653/ea0292231-10k_charlton.htm
 BGLWW,Blue Gold Ltd,"PO BOX 1348, GRAND CAYMAN",Metal Mining,0.0,N/A,
 QUMSR,Quantumsphere Acquisition Corp,NEW YORK,Blank Checks,0.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/2070900/000182912626006482/quantumsphereacq_10k.htm
 PGACU,PANTAGES CAPITAL ACQUSITION Corp,WILMINGTON,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2030829/000121390026024889/ea0278002-10k_pantages.htm
@@ -6841,7 +6843,7 @@ RMI,"RiverNorth Opportunistic Municipal Income Fund, Inc.",WEST PALM BEACH,,0.0,
 TENX,"TENAX THERAPEUTICS, INC.",CHAPEL HILL,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/34956/000119312526099393/tennx-20251231.htm
 RGT,"ROYCE GLOBAL TRUST, INC.",NEW YORK,,0.0,N/A,
 IROQ,"IF Bancorp, Inc.",WATSEKA,"Savings Institution, Federally Chartered",0.0,2025-06-30,https://www.sec.gov/Archives/edgar/data/1514743/000119312525201039/d91512d10k.htm
-LCCCR,Lakeshore Acquisition III Corp.,NEW YORK,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2049248/000192998026000034/lccc_10k.htm
+LCCCU,Lakeshore Acquisition III Corp.,NEW YORK,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2049248/000192998026000034/lccc_10k.htm
 RVRC,Revium Rx.,NEW YORK,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1839140/000121390026037573/ea0283368-10k_reviumrx.htm
 SPRB,"SPRUCE BIOSCIENCES, INC.",SOUTH SAN FRANCISCO,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1683553/000119312526097558/sprb-20251231.htm
 CMU,MFS HIGH YIELD MUNICIPAL TRUST,BOSTON,,0.0,N/A,
@@ -6865,7 +6867,7 @@ SRCRF,Scorpio Gold Corp,VANCOUVER,Gold and Silver Ores,0.0,N/A,
 RFM,"RiverNorth Flexible Municipal Income Fund, Inc.",WEST PALM BEACH,,0.0,N/A,
 PFXNZ,PhenixFIN Corp,NEW YORK,,0.0,2026-09-30,https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea0310724-10k_phenixfin.htm
 CDAQF,Compass Digital Acquisition Corp.,ZEPHYR COVE,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1851909/000149315226009210/form10-k.htm
-ALISR,Calisa Acquisition Corp,NEW YORK,Services-Computer Processing & Data Preparation,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2026767/000149315226012686/form10-k.htm
+ALIS,Calisa Acquisition Corp,NEW YORK,Services-Computer Processing & Data Preparation,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2026767/000149315226012686/form10-k.htm
 CBKM,CONSUMERS BANCORP INC /OH/,MINERVA,National Commercial Banks,0.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1006830/000143774926030039/cbkm20260630_10k.htm
 PLMJF,Plum Acquisition Corp. III,NEW YORK,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1845550/000121390026038648/ea0283752-10k_plumacq3.htm
 BOTJ,BANK OF THE JAMES FINANCIAL GROUP INC,LYNCHBURG,State Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1275101/000127510126000010/botj-20251231x10k.htm
@@ -6891,7 +6893,7 @@ OKYO,OKYO Pharma Ltd,LONDON,"Biological Products, (No Diagnostic Substances)",0.
 CNDAW,Concord Acquisition Corp II,NEW YORK,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1851959/000110465926033994/cnda-20251231x10k.htm
 FVNNR,Future Vision II Acquisition Corp.,"SEVEN MILE BEACH, GRAND CAYMAN",Services-Computer Integrated Systems Design,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2010653/000182912626001993/futurevision2_10k.htm
 PYPD,PolyPid Ltd.,PETACH TIKVA,Surgical & Medical Instruments & Apparatus,0.0,N/A,
-UYSCR,UY Scuti Acquisition Corp.,NEW YORK,Blank Checks,0.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/2036973/000118518526002932/uyscu10k033126.htm
+UYSCU,UY Scuti Acquisition Corp.,NEW YORK,Blank Checks,0.0,2026-03-31,https://www.sec.gov/Archives/edgar/data/2036973/000118518526002932/uyscu10k033126.htm
 PLRX,"PLIANT THERAPEUTICS, INC.",SOUTH SAN FRANCISCO,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1746473/000174647326000037/plrx-20251231.htm
 IVCAF,Investcorp AI Acquisition Corp.,"GEORGE TOWN, GRAND CAYMAN",Blank Checks,0.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1852889/000119312525082806/d901760d10k.htm
 GLV,Clough Global Dividend & Income Fund,DENVER,,0.0,N/A,
@@ -6899,7 +6901,7 @@ PNI,PIMCO NEW YORK MUNICIPAL INCOME FUND II,NEW YORK,,0.0,N/A,
 LCU,LION COPPER & GOLD CORP.,VANCOUVER,Metal Mining,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1339688/000106299326001760/form10k.htm
 ANVS,"Annovis Bio, Inc.",MALVERN,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1477845/000110465926027751/anvs-20251231x10k.htm
 UWHR,UWHARRIE CAPITAL CORP,ALBEMARLE,State Commercial Banks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/898171/000119312526093397/uwhr-20251231.htm
-SSEAU,STARRY SEA ACQUISITION CORP,GRAND CAYMAN,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2059165/000182912626003089/starryseaacq_10k.htm
+SSEAR,STARRY SEA ACQUISITION CORP,GRAND CAYMAN,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2059165/000182912626003089/starryseaacq_10k.htm
 NALG,North America Lithium & Gold Corp,GURNEE,Non-Operating Establishments,0.0,2005-12-31,https://www.sec.gov/Archives/edgar/data/1059689/000168316825001606/brightrock_10k-12312005.htm
 CGNRF,Libero Copper & Gold Corp,VANCOUVER,,0.0,N/A,
 AEAEW,AltEnergy Acquisition Corp,ROWAYTON,Motor Vehicle Parts & Accessories,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1852016/000119312526114361/d67185d10k.htm
@@ -7054,7 +7056,7 @@ SAEN,Genenta Science S.p.A.,MILAN,"Biological Products, (No Diagnostic Substance
 LISMF,LITHIUM SOUTH DEVELOPMENT Corp,VANCOUVER,,0.0,N/A,
 HURA,"TuHURA Biosciences, Inc./NV",TAMPA,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1498382/000119312526134950/hura-20251231.htm
 RVPH,"REVIVA PHARMACEUTICALS HOLDINGS, INC.",CUPERTINO,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1742927/000143774926010126/rvph20251231_10k.htm
-APCUF,ASPAC III Acquisition Corp.,WANCHAI,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1890361/000121390026023648/ea0273499-10k_aspac3.htm
+APCRF,ASPAC III Acquisition Corp.,WANCHAI,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1890361/000121390026023648/ea0273499-10k_aspac3.htm
 MCAGU,Mountain Crest Acquisition Corp. V,NEW YORK,Surgical & Medical Instruments & Apparatus,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1859035/000182912626002303/mountaincrest5_10k.htm
 GLBS,GLOBUS MARITIME LTD,ATHENS GREECE,Deep Sea Foreign Transportation of  Freight,0.0,N/A,
 RGNT,REGENTIS BIOMATERIALS LTD.,OR AKIVA,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",0.0,N/A,
@@ -7186,7 +7188,7 @@ ELECF,Electric Royalties Ltd.,VANCOUVER,,0.0,N/A,
 CEXYF,GIANT MINING CORP.,VANCOUVER,,0.0,N/A,
 PLRZ,Polyrizon Ltd.,RA'ANANA,Surgical & Medical Instruments & Apparatus,0.0,N/A,
 QNRX,"Quoin Pharmaceuticals, Ltd.",KFAR SABA,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1671502/000110465926035251/qnrx-20251231x10k.htm
-BRKCF,BARKSDALE RESOURCES CORP.,VANCOUVER,,0.0,N/A,
+BRKCD,BARKSDALE RESOURCES CORP.,VANCOUVER,,0.0,N/A,
 CLRB,"Cellectar Biosciences, Inc.",FLORHAM PARK,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1279704/000110465926023167/clrb-20251231x10k.htm
 KAPA,"Kairos Pharma, LTD.",LOS ANGELES,Pharmaceutical Preparations,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1962011/000149315226014159/form10-k.htm
 BMGL,Basel Medical Group Ltd,SINGAPORE,Services-Offices & Clinics of  Doctors of  Medicine,0.0,N/A,
@@ -7277,7 +7279,7 @@ MBIO,"MUSTANG BIO, INC.",WALTHAM,Pharmaceutical Preparations,0.0,2025-12-31,http
 RLYGF,Riley Gold Corp.,VANCOUVER,,0.0,N/A,
 ODYY,"Odyssey Health, Inc.",LAS VEGAS,Surgical & Medical Instruments & Apparatus,0.0,2026-07-31,https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyssey_i10k-073126.htm
 YOTA,Yotta Acquisition Corp,NEW YORK,Retail-Auto Dealers & Gasoline Stations,0.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1907730/000182912625002220/yottaacq_10k.htm
-ARCIW,Archimedes Tech SPAC Partners III Co.,CLAYMONT,Blank Checks,0.0,N/A,
+ARCIU,Archimedes Tech SPAC Partners III Co.,CLAYMONT,Blank Checks,0.0,N/A,
 BVAXF,BioVaxys Technology Corp.,ETOBICOKE,,0.0,N/A,
 PCMC,PUBLIC CO MANAGEMENT CORP,BEVERLY HILLS,Blank Checks,0.0,2025-09-30,https://www.sec.gov/Archives/edgar/data/1141964/000121465926001181/pcmc2226010k.htm
 IMCC,IM Cannabis Corp.,CENTRAL DISTRICT,Medicinal Chemicals & Botanical Products,0.0,N/A,
@@ -7523,7 +7525,7 @@ TETH,21Shares Ethereum ETF,NEW YORK,Commodity Contracts Brokers & Dealers,0.0,20
 TVCN,TV Channels Network Inc.,LAS VEGAS,"Communications Services, NEC",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1952670/000195267026000014/tvcn-20251231_10k.htm
 PGIM,PGIM Private Credit Fund,NEWARK,,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1923622/000119312526111462/ck0001923622-20251231.htm
 MIMDF,MiMedia Holdings Inc.,NEW YORK,,0.0,N/A,
-RCWBY,Rockwool A/S/ADR,COPENHAGEN,,0.0,N/A,
+RKWAF,Rockwool A/S/ADR,COPENHAGEN,,0.0,N/A,
 BRBF,BRB Foods Inc.,DOVER,Food and Kindred Products,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1976870/000147793226002290/brbfoods_10k.htm
 FGO,FG Holdings Ltd,HONG KONG SAR,Finance Services,0.0,N/A,
 MECPF,MUSTANG ENERGY CORP.,VANCOUVER,,0.0,N/A,
@@ -7587,7 +7589,7 @@ BENN,Bend NovaTech Group Ltd,GRAND CAYMAN,Fabricated Structural Metal Products,0
 TRMLF,Tourmaline Oil Corp/ADR,NEW YORK,,0.0,N/A,
 GBNXF,Gibson Energy Inc/ADR,NEW YORK,,0.0,N/A,
 LATAW,Galata Acquisition Corp. II,NASHVILLE,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2076427/000121390026034936/ea0283196-10k_galata2.htm
-PAXGU,Pine Tree Acquisition Corp.,CAYMAN ISLAND,Blank Checks,0.0,N/A,
+PAXGR,Pine Tree Acquisition Corp.,CAYMAN ISLAND,Blank Checks,0.0,N/A,
 MLIZY,MELIUZ S.A.,NEW YORK,,0.0,N/A,
 EVVO,Evvolutions LeadTech Inc,SINGAPORE,Services-Computer Integrated Systems Design,0.0,N/A,
 SBXE-WT,SilverBox Corp V,AUSTIN,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2081909/000110465926033348/sbxe-20251231x10k.htm
@@ -7680,9 +7682,9 @@ APURR,Aperture AC,ALHAMBRA,Finance Services,0.0,N/A,
 APXCF,APEX CRITICAL METALS CORP.,VANCOUVER,Metal Mining,0.0,N/A,
 PRNSY,Princes Group plc/ADR,NEW YORK,,0.0,N/A,
 LTGRU,Long Table Growth Corp.,DALLAS,Blank Checks,0.0,N/A,
-SUMAR,SUMA Acquisition Corp,TORONTO,Blank Checks,0.0,N/A,
+SUMAU,SUMA Acquisition Corp,TORONTO,Blank Checks,0.0,N/A,
 MARH,Starrygazey Inc.,HONG KONG,Services-Management Consulting Services,0.0,N/A,
-BIII-UN,Black Spade Acquisition III Co,CENTRAL,"Communications Services, NEC",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2087087/000110465926024679/none-20251231x10k.htm
+BIII-WT,Black Spade Acquisition III Co,CENTRAL,"Communications Services, NEC",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2087087/000110465926024679/none-20251231x10k.htm
 OIMAU,OneIM Acquisition Corp.,NEW YORK,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2088325/000121390026035757/ea0283069-10k_oneim.htm
 HRIBF,"Horiba, Ltd./ADR",NEW YORK,,0.0,N/A,
 CEPS,"Cantor Equity Partners VI, Inc.",NEW YORK,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2089536/000121390026037550/ea0282891-10k_cantor6.htm
@@ -7776,7 +7778,7 @@ AFNX,AfterNext Acquisition I Corp.,SINGAPORE,Blank Checks,0.0,N/A,
 SBKLF,Sumitomo Bakelite Co Limited/ADR,TOKYO,,0.0,N/A,
 XFLH-RI,XFLH Capital Corp,DOVER,Blank Checks,0.0,2026-08-31,https://www.sec.gov/Archives/edgar/data/2088103/000118518526005654/xflh10k083126.htm
 HQWWW,Horizon Quantum Holdings Pte. Ltd.,SINGAPORE,Services-Computer Programming Services,0.0,N/A,
-XSLLW,Xsolla SPAC 1,SHERMAN OAKS,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2088807/000121390026037649/ea0279324-10k_xsolla1.htm
+XSLLU,Xsolla SPAC 1,SHERMAN OAKS,Blank Checks,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/2088807/000121390026037649/ea0279324-10k_xsolla1.htm
 MTMCF,Metallium Limited/ADR,NEW YORK,,0.0,N/A,
 CRYAF,"Chery Automobile Co., Ltd./ADR",NEW YORK,,0.0,N/A,
 BORAY,"Bora Pharmaceuticals Co., Ltd./ADR",NEW YORK,,0.0,N/A,
@@ -8007,7 +8009,7 @@ OFED,Oconee Federal Financial Corp.,SENECA,"Savings Institution, Federally Chart
 AGXI,Athena Technology Acquisition Corp. II,NEW YORK,Hazardous Waste Management,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1882198/000121390026025927/ea0280158-10k_athena2.htm
 BCTF,"Bancorp 34, Inc.",ALAMOGORDO,"Savings Institution, Federally Chartered",0.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1668340/000155278125000058/e25055_bctf-10k.htm
 SHVLF,STARCORE INTERNATIONAL MINES LTD.,VANCOUVER,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),0.0,N/A,
-IXQUF,IX Acquisition Corp.,LONDON,"Communications Services, NEC",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1852019/000110465926041492/ixaqu-20251231x10k.htm
+IXQWF,IX Acquisition Corp.,LONDON,"Communications Services, NEC",0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1852019/000110465926041492/ixaqu-20251231x10k.htm
 CRTAF,Cartica Acquisition Corp,NEW YORK,Blank Checks,0.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1848437/000141057825000554/cite-20241231x10k.htm
 BKSC,BANK OF SOUTH CAROLINA CORP,CHARLESTON,State Commercial Banks,0.0,2022-12-31,https://www.sec.gov/Archives/edgar/data/1007273/000183988223005612/bksc-10k_123122.htm
 MPVDF,Mountain Province Diamonds Inc.,TORONTO,Metal Mining,0.0,N/A,
@@ -8094,10 +8096,10 @@ GIPL,Global Innovative Platforms Inc.,MAITLAND,Surgical & Medical Instruments & 
 ACBM,"ACRO BIOMEDICAL CO., LTD.",FISHERS,Services-Amusement & Recreation Services,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1622996/000164033426000241/acbm_10k.htm
 PTNRF,PARTNER COMMUNICATIONS CO LTD,ROSH HA AYIN ISRAEL,Radiotelephone Communications,0.0,N/A,
 TGOPF,3i GROUP PLC,ENGLAND SEI8XP,,0.0,N/A,
-IFED,UBS AG,ZURICH,National Commercial Banks,0.0,N/A,
+MLPB,UBS AG,ZURICH,National Commercial Banks,0.0,N/A,
 SNIRF,SENIOR PLC,RICKMANSWORTH,,0.0,N/A,
 BYDIF,BYD Electronic (International) Co Ltd,NEW YORK,,0.0,N/A,
-SOYB,Teucrium Commodity Trust,BURLINGTON,Commodity Contracts Brokers & Dealers,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1471824/000143774926006385/weat20251231_10k.htm
+TAGS,Teucrium Commodity Trust,BURLINGTON,Commodity Contracts Brokers & Dealers,0.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1471824/000143774926006385/weat20251231_10k.htm
 WCPRF,WHITECAP RESOURCES INC.,CALGARY,Crude Petroleum & Natural Gas,0.0,N/A,
 LTCFX,Alternative Strategies Income Fund,CINCINNATI,,0.0,N/A,
 MIMTF,Mitsubishi Materials Corp / ADR,TOKYO,,0.0,N/A,
@@ -8194,7 +8196,7 @@ BLNH,"Blue Line Holdings, Inc.",CASTLE PINES,Bottled & Canned Soft Drinks & Carb
 MTAL-WT,Metals Acquisition Corp. II,GRAND CAYMAN,Blank Checks,0.0,N/A,
 CLBR-WT,Colombier Acquisition Corp. III,PALM BEACH,Blank Checks,0.0,N/A,
 HUSIF,NICOLA MINING INC.,VANCOUVER,Metal Mining,0.0,N/A,
-PONOR,"Pono Capital Four, Inc.",HONOLULU,Blank Checks,0.0,N/A,
+PONOU,"Pono Capital Four, Inc.",HONOLULU,Blank Checks,0.0,N/A,
 CGDXF,XALI GOLD CORP.,VANCOUVER,,0.0,N/A,
 ZHDM,Ainnova Tech,HOUSTON,,0.0,N/A,
 ILPLF,Island Pharmaceuticals Ltd,CAMBERWELL,,0.0,N/A,
@@ -8541,7 +8543,7 @@ EFGH,Embed Financial Group Holdings,SINGAPORE,"Services-Business Services, NEC",
 ENT,"ENTRATA, INC.",LEHI,Services-Prepackaged Software,0.0,N/A,
 NTMJ,Nintech Mould Factory Inc.,TAIZHOU,"Plastics Products, NEC",0.0,N/A,
 XDT,Xdata Group,LONDON,Services-Prepackaged Software,0.0,N/A,
-WLCOW,Wilco 63 Corp,LAS VEGAS,Blank Checks,0.0,N/A,
+WLCOU,Wilco 63 Corp,LAS VEGAS,Blank Checks,0.0,N/A,
 BCHMF,Bachem Holding AG/ADR,BUBENDORF,,0.0,N/A,
 ITHLF,Ithaca Energy PLC/ADR,NEW YORK,,0.0,N/A,
 SIGEY,"Sigenergy Technology Co., Ltd./ADR",SHANGHAI,,0.0,N/A,
@@ -8562,7 +8564,7 @@ BKKXF,Bangkok Expressway & Metro Public Co Limited/ADR,BANGKOK,,0.0,N/A,
 OCAC-UN,Ocean Capital Acquisition Corp,168-200 CONNAUGHT ROAD CENTRAL,Blank Checks,0.0,2026-06-30,https://www.sec.gov/Archives/edgar/data/1926314/000149315226044555/form10-k.htm
 MRAAF,"Murata Manufacturing Co., Ltd./ADR",NEW YORK,,0.0,N/A,
 JPHLF,"Japan Post Holdings Co., Ltd./ADR",TOKYO,,0.0,N/A,
-SHOTU,RMG ML Sports Holdings,INCLINE VILLAGE,Blank Checks,0.0,N/A,
+SHOTR,RMG ML Sports Holdings,INCLINE VILLAGE,Blank Checks,0.0,N/A,
 MSAV,MSAV Holdings Ltd,KUALA LUMPUR,"Services-Equipment Rental & Leasing, NEC",0.0,N/A,
 RACD,Research Alliance Corp IV,NEW YORK,Blank Checks,0.0,N/A,
 SIAI,Silentium Ltd.,NESS ZIONA,Services-Prepackaged Software,0.0,N/A,
@@ -8620,7 +8622,7 @@ VWSYF,VESTAS WIND SYSTEMS A/S,8900 RANDERS,American Depositary Receipts,0.0,N/A,
 CYDX,"CYduct Diagnostics, Inc.",BOSTON,,0.0,N/A,
 UMGNF,Universal Music Group N.V./ADR,NEW YORK,,0.0,N/A,
 KSBI,KS BANCORP INC,SMITHFIELD,"Savings Institutions, Not Federally Chartered",0.0,1999-12-31,https://www.sec.gov/Archives/edgar/data/912764/000102140800001350/
-BFCH,"UNLOCKD, Inc.",LANCASTER,Metal Mining,0.0,2009-12-30,https://www.sec.gov/Archives/edgar/data/1395005/000141540810000146/purio10-k.htm
+BFCHD,"UNLOCKD, Inc.",LANCASTER,Metal Mining,0.0,2009-12-30,https://www.sec.gov/Archives/edgar/data/1395005/000141540810000146/purio10-k.htm
 IMC,IMC Rare Earths Ltd,SAO PAOLO,Metal Mining,0.0,N/A,
 RVII,Robinhood Ventures Fund II,MENLO PARK,,0.0,N/A,
 SPGH,Smart Pointer Group Holdings Ltd,"KWAI CHUNG, NEW TERRITORIES",Arrangement of  Transportation of  Freight & Cargo,0.0,N/A,
@@ -8696,7 +8698,7 @@ XTERW,Karman Line Acquisition Corp.,BOCA RATON,Blank Checks,0.0,N/A,
 DAIUF,"Daifuku Co., Ltd./ADR",NEW YORK,,0.0,N/A,
 CSBA,CSB Financial Inc.,BETHEL,"Savings Institutions, Not Federally Chartered",0.0,N/A,
 RBGPF,RECKITT BENCKISER GROUP PLC,SLOUGH,,0.0,N/A,
-THEOU,BOA Acquisition Corp. II,WASHINGTON,Blank Checks,0.0,N/A,
+THEOR,BOA Acquisition Corp. II,WASHINGTON,Blank Checks,0.0,N/A,
 SFBQF,SOFTBANK GROUP CORP.,TOKYO,,0.0,N/A,
 FJDIR,ARC Group Securities Acquisition I,TEMPE,Blank Checks,0.0,N/A,
 TCGX,TCGX Acquisition Corp.,GRAND CAYMAN,Blank Checks,0.0,N/A,
@@ -8931,7 +8933,7 @@ CORE,"Core Specialty Insurance Holdings, Inc.",BLUFFTON,"Fire, Marine & Casualty
 VRSA,Versa Bancorp,LONDON,"Commercial Banks, NEC",0.0,N/A,
 VCISF,VINCI /FI,RUEIL-MALMAISON CEDEX FRANCE,American Depositary Receipts,0.0,N/A,
 BIP,Brookfield Infrastructure Partners Inc.,NEW YORK,Natural Gas Transmisison & Distribution,0.0,N/A,
-EWGFF,Agrion International Ltd,VANCOUVER,,0.0,N/A,
+AGRNF,Agrion International Ltd,VANCOUVER,,0.0,N/A,
 ZEC,Bitwise Zcash ETF,SAN FRANCISCO,Commodity Contracts Brokers & Dealers,0.0,N/A,
 ZENO,Zeno42 Inc.,NEW YORK,Services-Prepackaged Software,0.0,N/A,
 BRBM,BirchBioMed Inc.,KING CITY,Pharmaceutical Preparations,0.0,N/A,
@@ -8973,6 +8975,9 @@ SILS,SILVER SCOTT MINES INC,HILTON HEAD,,0.0,N/A,
 RNAB,Rainier Acquisition Corp II,NEW YORK,,0.0,N/A,
 NDRBF,NIBE Industrier AB/ADR,MARKARYD,,0.0,N/A,
 ZACA,ZA Acquisition Corp. I,RED BANK,Blank Checks,0.0,N/A,
+BPGLF,Black Pearl Group Ltd,WELLINGTON,,0.0,N/A,
+SEIKY,Seiko Group Corporation/ADR,TOKYO,,0.0,N/A,
+QRON,Qrons Inc.,LONG ISLAND CITY,"Biological Products, (No Diagnostic Substances)",0.0,2024-12-31,https://www.sec.gov/Archives/edgar/data/1689084/000147793225002791/qron_10k.htm
 ESSI,"ECO SCIENCE SOLUTIONS, INC.",SAN CLEMENTE,Retail-Miscellaneous Retail,-45.0,2026-01-31,https://www.sec.gov/Archives/edgar/data/1490873/000147793226003725/essi_10k.htm
 TCRG,Cannaisseur Group Inc.,ATLANTA,Medicinal Chemicals & Botanical Products,-910.0,2025-12-31,https://www.sec.gov/Archives/edgar/data/1879270/000118518526001012/tcrg10k123125.htm
 CSUI,CANNABIS SUISSE CORP.,JACKSONVILLE,Real Estate,-931.0,2026-05-31,https://www.sec.gov/Archives/edgar/data/1680132/000168013226000010/csui-20260531_10k.htm
